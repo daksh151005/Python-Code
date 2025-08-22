@@ -1,0 +1,1 @@
+dict1={'name' : 'Ishi', 'age' : 56, 'weight': 56, 'marks': 78}
